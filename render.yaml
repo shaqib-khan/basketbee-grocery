@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: basketbee-backend
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        value: https://basketbee-grocery-store.netlify.app
+      - key: STRIPE_SECRET_KEY
+        value: sk_test_placeholder_key_for_development
+      - key: MONGODB_URI
+        sync: false
