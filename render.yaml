@@ -18,3 +18,4 @@ services:
         value: sk_test_placeholder_key_for_development
       - key: MONGODB_URI
         sync: false
+
