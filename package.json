@@ -5,7 +5,9 @@
   "private": true,
   "scripts": {
     "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
-    "start": "concurrently -n \"BACKEND,FRONTEND\" -c \"blue,green\" \"npm --prefix backend start\" \"npm --prefix frontend run dev\"",
+    "postinstall": "npm --prefix backend install",
+    "build": "npm --prefix backend install",
+    "start": "npm --prefix backend start",
     "backend": "npm --prefix backend run dev",
     "backend:start": "npm --prefix backend start",
     "frontend": "npm --prefix frontend run dev",
